@@ -1,0 +1,56 @@
+{
+  "best": "Linear Regression",
+  "scores": {
+    "Baseline (previous close)": {
+      "CV RMSE": 23.302394648957833,
+      "MAE": 18.99577595513581,
+      "RMSE": 25.721953346903664,
+      "R2": 0.9755281966176746
+    },
+    "Linear Regression": {
+      "CV RMSE": 23.645465756585505,
+      "MAE": 19.028604072056556,
+      "RMSE": 25.837387458919622,
+      "R2": 0.9753080562918499
+    },
+    "Decision Tree": {
+      "CV RMSE": 25.27385627954508,
+      "MAE": 19.695455335975918,
+      "RMSE": 26.399672105169465,
+      "R2": 0.974221648105353
+    },
+    "Random Forest": {
+      "CV RMSE": 24.005399799879022,
+      "MAE": 19.02662573774737,
+      "RMSE": 25.82244086278601,
+      "R2": 0.975336615972086
+    }
+  },
+  "features": [
+    "return_1d",
+    "close_vs_lag_1",
+    "close_vs_lag_5",
+    "close_vs_lag_10",
+    "close_vs_lag_20",
+    "close_vs_ma_5",
+    "close_vs_ma_10",
+    "close_vs_ma_20",
+    "close_vs_ma_50",
+    "volatility_20d",
+    "volume_change",
+    "range_pct"
+  ],
+  "trained_to": "2026-12-23",
+  "sklearn": "1.6.1",
+  "beats_baseline": false,
+  "quality": {
+    "Original rows": 1235,
+    "Missing values": 0,
+    "Duplicate dates": 0,
+    "Rows with non-positive price or negative volume": 0,
+    "Inconsistent OHLC rows (kept, review)": 0,
+    "Zero-volume rows (kept, review)": 2,
+    "Daily moves above 7% (kept, review)": 6,
+    "Final rows": 1235
+  }
+}
